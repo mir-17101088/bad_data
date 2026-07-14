@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bangladesh's Data Is Too Broad, Too Locked, or Missing Entirely | The Daily Star</title>
+
+<!-- Fonts Import -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://db.onlinewebfonts.com/c/4fe3ba407aa2075f2cd355627158fbbf?family=Denton+Condensed+Test" rel="stylesheet" type="text/css"/>
+
+<style>
+  :root {
+    /* Brand Grey Scale Palette */
+    --gray-1: #EDEEF0;
+    --gray-2: #D3D6DB;
+    --gray-3: #B0B5BE;
+    --gray-4: #8B939F;
+    --gray-5: #687382;
+    --gray-6: #475467;
+    --gray-7: #3C4758;
+    --gray-8: #323C49;
+    --gray-9: #28303B;
+    --gray-10: #20262E;
+
+    /* Brand Base Colors */
+    --site-title-black: #101828;
+    --pure-black: #131313;
+    --white: #FFFFFF;
+    --logo-blue: #040D33;
+
+    /* Editorial Category Tokens */
+    --news-accent: #0185C6;
+    --breaking-accent: #C60001;
+    --sports-accent: #019933;
+    --business-accent: #B0832B;
+    --culture-accent: #7D0066;
+    --life-accent: #997B50;
+
+    /* Typography Token Mappings */
+    --display: 'Inter', sans-serif;
+    --body: 'Inter', sans-serif;
+    --ui: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', 'Courier New', monospace;
+    --serif: 'Inter', sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background-color: #ffffff; /* pure white */
+    color: var(--pure-black);
+    font-family: var(--body);
+    font-size: 19px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--news-accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    transition: color 0.15s ease;
+  }
+  a:hover {
+    color: var(--business-accent);
+  }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--news-accent);
+    outline-offset: 3px;
+  }
+
+  .wrap {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 72px 24px 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* sitewide data-grid background wash */
+  .data-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(211, 214, 219, 0.25) 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+  }
+
+  /* ---------- Typography Styles ---------- */
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--site-title-black);
+    font-family: var(--display);
+    font-weight: 700;
+  }
+
+  h2.section-head {
+    font-size: clamp(24px, 3.4vw, 32px);
+    margin: 44px 0 20px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  article p {
+    margin: 0 0 22px;
+    font-size: 19px;
+    color: var(--pure-black);
+    font-style: normal;
+  }
+
+  /* Introductory paragraphs */
+  .intro-text {
+    font-family: var(--serif);
+    font-size: 18.5px;
+    line-height: 1.7;
+    color: var(--gray-9);
+    font-style: normal;
+  }
+
+  /* Drop Cap for first letter of article */
+  .dropcap {
+    font-family: var(--serif);
+    font-size: 4.5rem;
+    float: left;
+    line-height: 0.8;
+    margin-top: 4px;
+    margin-right: 10px;
+    font-weight: 700;
+    color: var(--news-accent);
+  }
+
+  blockquote.pull {
+    margin: 36px 0;
+    padding: 4px 0 4px 24px;
+    border-left: 4px solid var(--news-accent);
+  }
+  blockquote.pull p {
+    font-family: var(--serif);
+    font-style: normal;
+    font-size: 20px;
+    color: var(--pure-black);
+    margin: 0 0 10px;
+  }
+  blockquote.pull cite {
+    font-family: var(--ui);
+    font-style: normal;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray-6);
+  }
+
+  /* ---------- Stat strip (signature element) ---------- */
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--gray-2);
+    border-bottom: 1px solid var(--gray-2);
+    margin: 48px 0 12px;
+    background: rgba(237, 238, 240, 0.2);
+  }
+  .stat {
+    padding: 24px 16px;
+    text-align: center;
+    border-left: 1px solid var(--gray-2);
+  }
+  .stat:first-child { border-left: none; }
+  .stat .num {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(30px, 6vw, 48px);
+    color: var(--news-accent);
+    display: block;
+    line-height: 1;
+  }
+  .stat .label {
+    font-family: var(--ui);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--gray-6);
+    display: block;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+  .strip-caption {
+    font-family: var(--ui);
+    font-size: 12px;
+    color: var(--gray-5);
+    text-align: right;
+    margin: 8px 0 48px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Server-status inline visual ---------- */
+  .status-panel {
+    margin: 16px 0 30px;
+    padding: 20px;
+    background: var(--white);
+    border: 1px solid var(--gray-2);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  }
+  .status-panel .status-title {
+    font-family: var(--ui);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gray-6);
+    margin-bottom: 14px;
+  }
+  .status-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+  .status-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--ui);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gray-8);
+  }
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--breaking-accent);
+    flex-shrink: 0;
+    box-shadow: 0 0 0 3px rgba(198, 0, 1, 0.15);
+    margin-right: 12px;
+  }
+  .status-dot.teal-dot {
+    background-color: var(--news-accent) !important;
+    box-shadow: 0 0 0 3px rgba(1, 133, 198, 0.15) !important;
+  }
+  .status-summary {
+    margin-top: 14px;
+    font-family: var(--ui);
+    font-size: 12px;
+    color: var(--gray-5);
+    font-style: italic;
+  }
+
+  /* ---------- SPI gauge ---------- */
+  .spi-panel {
+    margin: 16px 0 36px;
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--gray-2);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  }
+  .spi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .spi-score {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 36px;
+    color: var(--site-title-black);
+  }
+  .spi-score span {
+    font-family: var(--ui);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gray-5);
+    margin-left: 8px;
+    text-transform: uppercase;
+  }
+  .quintiles {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+  }
+  .quintile {
+    flex: 1;
+    height: 8px;
+    background: var(--gray-2);
+    border-radius: 2px;
+  }
+  .quintile.active { background: var(--news-accent); }
+  
+  .pillar-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--ui);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gray-7);
+    padding: 10px 0;
+    border-top: 1px solid var(--gray-1);
+  }
+  .pillar-row > span:first-child {
+    flex: 1;
+    text-align: left;
+  }
+  .pillar-row.lowest { color: var(--breaking-accent); font-weight: 600; }
+  .pillar-row .bar {
+    flex: 0 1 180px;
+    height: 8px;
+    background: var(--gray-2);
+    border-radius: 4px;
+    margin: 0 16px;
+    position: relative;
+    overflow: hidden;
+  }
+  .pillar-row .bar span {
+    display: block;
+    height: 100%;
+    background: var(--gray-5);
+    border-radius: 4px;
+  }
+  .pillar-row.lowest .bar span { background: var(--breaking-accent); }
+
+  /* ---------- Unified Premium Card / Data Widget (Table Overhaul) ---------- */
+  .data-table-block {
+    background: var(--white);
+    border: 1px solid var(--gray-2);
+    border-radius: 8px;
+    padding: 28px 24px;
+    margin: 36px 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+  }
+  .data-table-block .dtb-label {
+    font-family: var(--ui);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--news-accent);
+    margin: 0 0 8px;
+  }
+  .data-table-block h3 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--site-title-black);
+    margin: 0 0 12px;
+    line-height: 1.3;
+  }
+  .data-table-block .dtb-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-family: var(--ui);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--gray-6);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--gray-1);
+  }
+  .data-table-block .dtb-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .data-table-block .dtb-legend i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .data-table-block .dtb-legend .dot-district { background: var(--sports-accent); }
+  .data-table-block .dtb-legend .dot-excel { background: var(--news-accent); }
+  .data-table-block .dtb-legend .dot-separated { background: var(--business-accent); }
+
+  .data-table-block .dtb-scroll {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    border-top: 1px solid var(--gray-2);
+    border-bottom: 1px solid var(--gray-2);
+  }
+  
+  .data-table-block table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    font-size: 13px;
+  }
+  .data-table-block thead th {
+    font-family: var(--ui);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--gray-6);
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 2px solid var(--gray-2);
+    background: var(--gray-1);
+    white-space: normal;
+    word-wrap: break-word;
+  }
+  .data-table-block thead th:nth-child(1) { width: 28%; }
+  .data-table-block thead th:nth-child(2) { width: 22%; }
+  .data-table-block thead th:nth-child(3) { width: 20%; }
+  .data-table-block thead th:nth-child(4) { width: 14%; }
+  .data-table-block thead th:nth-child(5) { width: 16%; }
+  .data-table-block tbody td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--gray-1);
+    vertical-align: top;
+    font-family: var(--ui);
+    color: var(--gray-8);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  .data-table-block tbody tr {
+    transition: background-color 0.15s ease;
+  }
+  .data-table-block tbody tr:hover {
+    background-color: rgba(237, 238, 240, 0.4);
+  }
+  .data-table-block td.pub-name {
+    font-family: var(--ui);
+    font-weight: 600;
+    color: var(--site-title-black);
+    font-size: 12.5px;
+    line-height: 1.4;
+  }
+  .data-table-block .pub-name-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .data-table-block .pub-name-text.expanded {
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+  .data-table-block .pub-toggle {
+    background: none;
+    border: none;
+    color: var(--news-accent);
+    font-family: var(--ui);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    margin-top: 4px;
+    text-decoration: underline;
+    transition: color 0.15s ease;
+  }
+  .data-table-block .pub-toggle:hover {
+    color: var(--gray-9);
+  }
+  .data-table-block td.pub-date {
+    font-family: var(--ui);
+    font-size: 11px;
+    color: var(--gray-5);
+    white-space: nowrap;
+  }
+
+  /* Refined pill-shaped badges using Inter 11px with soft wash backgrounds */
+  .data-table-block .tag {
+    display: inline-block;
+    font-family: var(--ui);
+    font-size: 10px;
+    font-weight: 500;
+    padding: 2px 7px;
+    border-radius: 20px;
+    margin: 1px 2px 1px 0;
+    white-space: nowrap;
+    border: 1px solid transparent;
+    transition: all 0.15s ease;
+    background: rgba(71, 84, 103, 0.08); /* Default soft gray wash */
+    color: var(--gray-7);
+  }
+  .data-table-block .tag-district {
+    background: rgba(1, 153, 51, 0.08);
+    color: var(--sports-accent);
+    font-weight: 600;
+  }
+  .data-table-block .tag-excel {
+    background: rgba(1, 133, 198, 0.08);
+    color: var(--news-accent);
+    font-weight: 600;
+  }
+  .data-table-block .tag-separated {
+    background: rgba(176, 131, 43, 0.08);
+    color: var(--business-accent);
+    font-weight: 600;
+  }
+  .data-table-block .tag-muted {
+    opacity: 0.55;
+  }
+  .data-table-block .dtb-note {
+    font-family: var(--ui);
+    font-size: 12px;
+    color: var(--gray-5);
+    margin-top: 14px;
+    font-style: italic;
+  }
+  .data-table-block .dtb-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 24px;
+    font-family: var(--ui);
+    font-size: 13px;
+  }
+  .data-table-block .dtb-pagination button {
+    min-width: 32px;
+    height: 32px;
+    padding: 0 8px;
+    background: var(--white);
+    border: 1px solid var(--gray-3);
+    border-radius: 6px;
+    color: var(--gray-7);
+    cursor: pointer;
+    font-family: var(--ui);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+  }
+  .data-table-block .dtb-pagination button:hover:not(:disabled) {
+    border-color: var(--gray-6);
+    color: var(--site-title-black);
+    background-color: var(--gray-1);
+  }
+  .data-table-block .dtb-pagination button.active {
+    background: var(--news-accent);
+    border-color: var(--news-accent);
+    color: var(--white);
+    font-weight: 600;
+  }
+  .data-table-block .dtb-pagination button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    border-color: var(--gray-2);
+  }
+
+  /* ---------- Quote Cards ---------- */
+  .quote-card {
+    background: var(--white);
+    border: 1px solid var(--gray-2);
+    border-left: 5px solid;
+    border-right: 5px solid;
+    border-radius: 6px;
+    padding: 24px;
+    max-width: 100%;
+    margin: 32px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+  }
+  .quote-source {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .quote-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--gray-1);
+    border: 1px solid var(--gray-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--business-accent);
+  }
+  .quote-name {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--site-title-black);
+    line-height: 1.2;
+  }
+  .quote-title {
+    font-family: var(--ui);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--gray-5);
+    margin-top: 2px;
+  }
+  .quote-text {
+    font-family: var(--serif);
+    font-style: normal;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--pure-black);
+    margin: 0;
+  }
+
+  /* Premium Pill Link Buttons */
+  .btn-pill {
+    background: rgba(1, 133, 198, 0.08);
+    color: var(--news-accent);
+    border: none;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-family: var(--ui) !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    margin: 0 4px;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    transition: all 0.15s ease;
+  }
+  .btn-pill:hover {
+    background: var(--news-accent);
+    color: var(--white);
+  }
+
+  /* ---------- Cohesive Premium Modal Styles ---------- */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.55);
+    backdrop-filter: blur(3px);
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  
+  .modal-card {
+    background: var(--white) !important;
+    color: var(--pure-black) !important;
+    width: 100%;
+    max-width: 440px;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 20px 24px -4px rgba(16, 24, 40, 0.1), 0 8px 8px -4px rgba(16, 24, 40, 0.04);
+    border: 1px solid var(--gray-2);
+    position: relative;
+    animation: modalFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--gray-1);
+    padding-bottom: 12px;
+  }
+
+  .modal-header h4 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--site-title-black);
+  }
+
+  .modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--gray-5);
+    line-height: 1;
+    padding: 0 4px;
+    transition: color 0.15s ease;
+  }
+
+  .modal-close-btn:hover {
+    color: var(--site-title-black);
+  }
+
+  .modal-body-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .modal-body-list li {
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    font-family: var(--ui);
+    font-size: 15px;
+    color: var(--gray-8);
+  }
+  
+  .modal-body-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  .modal-bullet {
+    height: 8px;
+    width: 8px;
+    background-color: var(--news-accent);
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 12px;
+    flex-shrink: 0;
+  }
+
+  @keyframes modalFadeIn {
+    from { opacity: 0; transform: scale(0.96) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  /* ---------- URL drawer & list ---------- */
+  .url-toggle-btn {
+    background: rgba(1, 133, 198, 0.08);
+    color: var(--news-accent);
+    border: none;
+    border-radius: 12px;
+    padding: 2px 10px;
+    font-family: var(--ui) !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    margin: 0 4px;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    transition: all 0.15s ease;
+  }
+  .url-toggle-btn:hover {
+    background: var(--news-accent);
+    color: var(--white);
+  }
+
+  .server-drawer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out, margin 0.3s ease-in-out, padding 0.3s ease-in-out;
+    background-color: var(--white);
+    border: 1px solid transparent;
+    font-family: var(--mono);
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 0;
+    padding: 0 20px;
+  }
+
+  .server-drawer.open {
+    max-height: 300px;
+    margin: 16px 0 24px 0;
+    padding: 16px 20px;
+    border-color: var(--gray-2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  }
+
+  .server-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .server-list li {
+    font-size: 13.5px;
+    color: var(--pure-black);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--gray-1);
+    display: flex;
+    align-items: center;
+  }
+  
+  .server-list li:last-child {
+    border-bottom: none;
+  }
+
+  .section-break {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 48px 0;
+  }
+  .section-break::before,
+  .section-break::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--gray-2);
+  }
+  .section-break-marks {
+    font-family: var(--ui);
+    font-size: 13px;
+    letter-spacing: 0.25em;
+    color: var(--gray-5);
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  /* ---------- Missing Datasets Widget ---------- */
+  .ms-widget {
+    margin: 16px 0 36px;
+    color: var(--pure-black);
+  }
+  .ms-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  @media (max-width: 600px) {
+    .ms-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ms-card {
+    --cat: var(--gray-4);
+    display: block;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1.5px solid var(--gray-2);
+    background: var(--white);
+    color: var(--site-title-black);
+    font-family: var(--ui);
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .ms-card:hover,
+  .ms-card:focus-visible {
+    border-color: var(--cat);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  }
+
+  .ms-card:focus-visible {
+    outline: 2px solid var(--news-accent);
+    outline-offset: 3px;
+  }
+
+  .ms-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .ms-card .icon {
+    font-size: 20px;
+    color: var(--cat);
+    flex-shrink: 0;
+  }
+  
+  .ms-card .text-wrap {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ms-card .text {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .ms-card .click-to-see {
+    font-size: 11px;
+    color: var(--gray-5);
+    margin-top: 4px;
+    font-weight: 400;
+  }
+
+  .ms-card .details {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease;
+  }
+
+  .ms-card.expanded .details {
+    grid-template-rows: 1fr;
+  }
+
+  .ms-card .details-inner {
+    overflow: hidden;
+  }
+
+  .ms-card .details-content {
+    padding-top: 12px;
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--gray-8);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .ms-caption {
+    margin: 14px 0 0;
+    text-align: right;
+    font-family: var(--ui);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gray-5);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* Missing Stats Modal */
+  .ms-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.55);
+    backdrop-filter: blur(3px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 99999;
+  }
+
+  .ms-overlay.open { display: flex; }
+
+  .ms-modal {
+    --cat-color: var(--site-title-black);
+    background: var(--white);
+    max-width: 440px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid var(--gray-2);
+    position: relative;
+    box-shadow: 0 20px 24px -4px rgba(16, 24, 40, 0.1), 0 8px 8px -4px rgba(16, 24, 40, 0.04);
+    animation: modalFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .ms-modal-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--gray-5);
+    cursor: pointer;
+    line-height: 1;
+    padding: 4px;
+    transition: color 0.15s ease;
+  }
+
+  .ms-modal-close:hover { color: var(--site-title-black); }
+
+  .ms-cat-tag {
+    font-family: var(--ui);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cat-color);
+    margin: 0 0 10px;
+    padding-right: 24px;
+  }
+
+  .ms-name {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 0 0 14px;
+    padding-right: 10px;
+    color: var(--site-title-black);
+  }
+
+  .ms-why {
+    font-family: var(--serif);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--pure-black);
+    margin: 0;
+  }
+
+  .ms-why.placeholder { font-style: italic; color: var(--gray-5); }
+
+  /* ---------- Responsive and Layout Tweaks ---------- */
+  @media (max-width:560px) {
+    body { font-size: 17.5px; }
+    .stat-strip { grid-template-columns: repeat(2, 1fr); }
+    .stat { border-bottom: 1px solid var(--gray-2); }
+    .stat:nth-child(odd) { border-left: none; }
+    .stat:nth-child(3), .stat:nth-child(4) { border-bottom: none; }
+    .quote-card { padding: 18px; }
+    .data-table-block { padding: 20px 16px; }
+    .data-table-block .dtb-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .data-table-block table { min-width: 600px; }
+  }
+
+  /* ═══════════ HERO ═══════════ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(20px, 4vw, 40px) clamp(20px, 5vw, 64px) clamp(24px, 4vw, 42px);
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--site-title-black);
+  }
+
+  .hero__media {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+  }
+
+  .hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 35% center;
+    display: block;
+  }
+
+  .hero__scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(16, 24, 40, .70) 0%, rgba(16, 24, 40, .40) 20%, rgba(16, 24, 40, .20) 42%, rgba(16, 24, 40, .60) 70%, rgba(16, 24, 40, .95) 100%),
+      linear-gradient(90deg, rgba(16, 24, 40, .60) 0%, rgba(16, 24, 40, .10) 65%);
+  }
+
+  .hero__inner {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6px 0 0;
+    z-index: 1;
+  }
+
+  .hero__top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .hero__masthead {
+    height: 30px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    opacity: .96;
+  }
+
+  .hero__kicker {
+    font-family: var(--ui);
+    font-size: .74rem;
+    font-weight: 600;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .9);
+    padding-left: 16px;
+    border-left: 1px solid rgba(255, 255, 255, .4);
+  }
+
+  .hero__head {
+    position: relative;
+    max-width: 1100px;
+  }
+
+  .hero__title {
+    margin: 0;
+    font-family: 'Denton Condensed Test', 'Denton Condensed', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.2rem, 8vw, 5.2rem);
+    line-height: 0.95;
+    letter-spacing: -.02em;
+    color: #ffffff;
+    text-shadow: 0 4px 30px rgba(16, 24, 40, 0.45);
+    text-wrap: balance;
+  }
+
+  .hero__lead {
+    display: block;
+    font-size: clamp(1.3rem, 3.4vw, 2.4rem);
+    font-weight: 500;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0.1em;
+    text-shadow: 0 2px 24px rgba(0, 0, 0, .6), 0 1px 3px rgba(0, 0, 0, .4);
+  }
+
+  .hero__display {
+    display: block;
+    font-family: 'Denton Condensed Test', 'Denton Condensed', sans-serif;
+    font-size: clamp(2.5rem, 9.5vw, 6.5rem);
+    font-weight: 900;
+    line-height: .95;
+    letter-spacing: -.02em;
+    background: linear-gradient(176deg, #ffffff 4%, #EDEEF0 40%, #B0832B 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #ffffff;
+  }
+
+  .hero__sub {
+    font-family: 'IBM Plex Serif', Georgia, serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(1.1rem, 2.3vw, 1.6rem);
+    color: var(--gray-1);
+    margin: .9em 0 0;
+    max-width: 55ch;
+    line-height: 1.5;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, .6), 0 1px 3px rgba(0, 0, 0, .4);
+  }
+
+  .hero__byline {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: clamp(20px, 3vw, 30px);
+    font-family: var(--ui);
+    font-size: .82rem;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .95);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, .4);
+  }
+
+  .hero__byline-rule {
+    width: 42px;
+    height: 2px;
+    background: var(--business-accent);
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .hero__scroll {
+    position: relative;
+    align-self: center;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--ui);
+    font-size: .66rem;
+    font-weight: 600;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .85);
+    text-decoration: none;
+    z-index: 10;
+  }
+
+  .hero__scroll-arrow {
+    font-size: 1rem;
+    line-height: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero__scroll-arrow {
+      animation: heroBob 1.8s ease-in-out infinite;
+    }
+  }
+
+  @keyframes heroBob {
+    0%, 100% { transform: translateY(0); opacity: .85; }
+    50% { transform: translateY(5px); opacity: .4; }
+  }
+
+  @media (max-width:600px) {
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+    .hero__img {
+      object-fit: cover;
+      object-position: center center;
+    }
+    .hero__top {
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+    .hero__masthead {
+      height: 26px;
+    }
+    .hero__kicker {
+      font-size: .65rem;
+      letter-spacing: .2em;
+      padding-left: 0;
+      border-left: none;
+      color: #fff;
+    }
+    .hero__inner {
+      padding-top: 2px;
+      flex: 1;
+      justify-content: flex-start;
+      text-align: center;
+    }
+    .hero__head {
+      margin: auto 0;
+      padding-bottom: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .hero__title {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: clamp(2.4rem, 8vw, 3.2rem);
+    }
+    .hero__display {
+      font-size: 11vw;
+      text-wrap: balance;
+    }
+    .hero__lead,
+    .hero__sub {
+      text-align: center;
+      max-width: 100%;
+      color: #fff;
+    }
+    .hero__sub {
+      font-size: 1.1rem;
+      margin: .75em auto 0;
+    }
+    .hero__byline {
+      justify-content: center;
+      margin-top: 30px;
+    }
+    .hero__byline-rule {
+      display: none;
+    }
+    .hero__scroll {
+      padding-top: 16px;
+      padding-bottom: 4px;
+    }
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--gray-2);
+    margin-top: 64px;
+    padding: 32px 0 60px;
+    font-family: var(--ui);
+    font-size: 12px;
+    color: var(--gray-5);
+    letter-spacing: 0.02em;
+    text-align: center;
+  }
+
+  /* ═══════════ Scroll-reveal motion ═══════════ */
+  @media (prefers-reduced-motion: no-preference) {
+    body.reveal-on .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+    }
+    body.reveal-on .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="data-bg" aria-hidden="true"></div>
+
+<!-- ════════════ HERO ════════════ -->
+<header class="hero" role="banner">
+  <div class="hero__media">
+    <img src="hero_imgae.png" class="hero__img" alt="Bangladesh Data Quality Hero Image">
+    <div class="hero__scrim"></div>
+  </div>
+  <div class="hero__inner">
+    <div class="hero__top">
+      <a href="https://www.thedailystar.net" target="_blank" rel="noopener noreferrer">
+        <img src="logo.svg" class="hero__masthead" alt="The Daily Star">
+      </a>
+    </div>
+    <div class="hero__head">
+      <h1 class="hero__title">
+        <span class="hero__lead">Bangladesh's data is</span>
+        <span class="hero__display">Too Broad, Too Locked, or Missing</span>
+      </h1>
+      <p class="hero__sub">A Daily Star review of the country's key official surveys finds critical data too broad to be useful, hard to access, or missing altogether, with real consequences for governance, planning and accountability.</p>
+      <p class="hero__byline" style="font-family: var(--ui); font-size: 15px; color: var(--gray-3); letter-spacing: 0.05em; font-weight: 500; text-transform: uppercase; margin-top: 24px; text-align: center;">Reporting: Abdullah Hel Bubun</p>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#article" aria-label="Scroll to the story">
+    <span class="hero__scroll-arrow" aria-hidden="true">&#8595;</span>
+  </a>
+</header>
+
+<div class="wrap" id="article">
+
+  <article>
+
+    <!-- Introductory Prose Section -->
+    <p class="intro-text"><span class="dropcap">S</span>haymol Dash, a Dhaka University student, wanted to know how many people in his home district of Sunamganj live with mental or physical impairments.</p> 
+    <p class="intro-text">The Bangladesh Bureau of Statistics' (BBS) Health and Morbidity Status Survey (HMSS) Final Report 2025 had the data he was looking for, but only down to the divisional level. The district-level statistics he needed simply did not exist in the published data.</p>
+    <p class="intro-text">On another occasion, he went looking for the 2001 Bangladesh population census. He couldn't find it. BBS's website currently hosts only the 2011 and 2022 censuses. Across the border, India's central statistical agency host official census records going back to the colonial period.</p>
+    <p class="intro-text">Shaymol told The Daily Star that he grows frustrated every time he tries to find data on the BBS website, as multiple pages containing publications is broken.</p>
+    <p class="intro-text">His experience, however, is representative of deeper flaws in Bangladesh's official statistics — thin geographic coverage, poor data services, and limited public accessibility.</p>
+
+
+
+    <div class="section-break">
+      <div class="section-break-marks" style="color: var(--gray-4); letter-spacing: 12px; font-size: 18px;">
+        &#x2022;&ensp;&#x2022;&ensp;&#x2022;
+      </div>
+    </div>
+
+    <h2 class="section-head">Locked away, and only at the divisional level</h2>
+
+    <p>In January 2026, the BBS published a <a href="https://bbs.gov.bd/pages/files/6a095646af5b16b9ec4031cf" target="_blank" rel="noopener">compendium</a> summarising 25 of its key works from the past three years, including two censuses and 23 surveys. The Daily Star reviewed all 25 publications and found that 19 of them do not break data down below the divisional level. Only five publications include district-level figures: the Population and Housing Census 2022, the Economic Census 2024, the Bangladesh Sample Vital Statistics 2022, ICT Access and use by Households and Individuals Survey 2024-25 Annual Report and the Citizen Perception Survey 2025.</p>
+
+    <p>The absence of district-level data limits the ability of researchers, policymakers, and local administrators to identify geographic disparities and design interventions tailored to local needs. In practice, this means the data cannot reveal which specific district is witnessing a spike in violence against women or a malnutrition problem, since divisional averages can mask a struggling district behind its better-performing neighbours.</p>
+
+    <!-- Refactored Data Table Section -->
+    <section class="data-table-block">
+      <h3>BBS' key publications (2022-2025): geographic coverage and formats</h3>
+      
+      <div class="dtb-legend">
+        <span><i class="dot-district"></i> District-level data</span>
+        <span><i class="dot-excel"></i> Excel format</span>
+        <span><i class="dot-separated"></i> Separated download</span>
+      </div>
+
+      <div class="dtb-scroll">
+        <table id="dtbTable">
+          <thead>
+            <tr>
+              <th>Publication</th>
+              <th>Geographic Coverage</th>
+              <th>Download Option</th>
+              <th>Published format</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="dtbBody">
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Population and Housing Census 2022</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag tag-district">District</span><span class="tag">National</span><span class="tag">Upazila</span><span class="tag">Union</span></td>
+              <td><span class="tag tag-separated">Separated Download</span><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span><span class="tag tag-excel">Excel</span></td>
+              <td class="pub-date">November 2023</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Economic Census 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag tag-district">District</span><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span><span class="tag tag-separated">Separated Download</span></td>
+              <td><span class="tag">PDF</span><span class="tag tag-excel">Excel</span></td>
+              <td class="pub-date">March 2026</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">ICT Access and use by Households and Indivisuals Survey 2024-25 Annual Report</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span><span class="tag tag-district">District</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">April 2026</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">WASH in Educational and Healthcare Facilities Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">December 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Citizen Perception Survey (CPS) 2025 Final Report</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag tag-district">District</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">December 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Health and Morbidity Status Survey (HMSS) Final Report 2025</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span><span class="tag">Division</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">November 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Multiple Indicator Cluster Survey 2025 Preliminary Report</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">November 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Food Security Situation and Coping Mechanism in Bangladesh</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">September 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Violence Against Women (VAW) Survey 2024</span>
+
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">October 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Productive and Sustainable Agriculture Survey 2025</span>
+
+              </td>
+              <td><span class="tag">National</span><span class="tag">Division</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">June 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Household Production Satellite Account (HPSA) Report</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">September 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Report on Private Educational Institutions Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">June 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">"Disability Insights from Labour Force Survey 2022" Final Report</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">April 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Sherpur Ethnic Survey (SES) 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag tag-district">District</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">January 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">User Satisfaction Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">February 2024</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">National Thalassemia Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">July 2024</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Report on Research and Development Survey 2022</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">May 2024</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Food Security Statistics 2023</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span><span class="tag">Division</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">December 2023</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Bangladesh Sample Vital Statistics 2022</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag tag-district">District</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">December 2023</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">National Child Labour Survey</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">July 2023</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Establishment Based Sector Wise Working Children Survey 2023</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">March 2024</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Households Based Environmental Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span><span class="tag">Division</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">March 2025</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Socio-Economic and Demographic Survey 2023</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag tag-muted">Download Link Unavailable</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">June 2024</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Household Income and Expenditure Survey (HIES) 2022</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">National</span><span class="tag">Division</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span></td>
+              <td class="pub-date">December 2023</td>
+            </tr>
+            <tr>
+              <td class="pub-name">
+                <span class="pub-name-text">Labour Force Survey 2024</span>
+                <button class="pub-toggle" onclick="this.previousElementSibling.classList.toggle('expanded'); this.textContent = this.textContent==='more'?'less':'more'">more</button>
+              </td>
+              <td><span class="tag">Division</span><span class="tag">National</span></td>
+              <td><span class="tag">Bulk Download</span></td>
+              <td><span class="tag">PDF</span><span class="tag tag-excel">Excel</span></td>
+              <td class="pub-date">June 2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dtb-pagination" id="dtbPagination"></div>
+    </section>
+
+    <p>Contacted by this correspondent, Emdadul Haque, director of the Demography and Health Wing at the Bangladesh Bureau of Statistics, identified resource constraints as the primary reason why BBS can not provide district-level figures.</p>
+     
+    <!-- Quote Card: Emdadul Haque (Business/Orange accent) -->
+    <div class="quote-card" style="border-left-color: var(--business-accent); border-right-color: var(--business-accent);">
+      <div class="quote-source">
+        <div class="quote-avatar" style="color: var(--business-accent);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2H3c-1 0-1 1-1 2v4c0 1 1 1 2 1zm11 0c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2h-3c-1 0-1 1-1 2v4c0 1 1 1 2 1z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="quote-name">Emdadul Haque</div>
+          <div class="quote-title">Director, Demography &amp; Health Wing, BBS</div>
+        </div>
+      </div>
+      <p class="quote-text">
+        "To provide district-level figures, you would need almost 64 times the current sample size. A bigger sample means a bigger budget."
+      </p>
+    </div>
+
+    <p>He added stronger demand from policymakers and planners could push BBS toward making that change.</p>
+    
+    <p class="report-text">
+      The BBS publications are also hard to use even where detailed data exists. Only three
+      <button type="button" class="btn-pill" onclick="openBbsModal()">see list</button>
+      of the 25 reviewed publications provided excel-datasets. The rest are available solely as PDFs, which forces researchers, journalists, policymakers or anyone else who needs specific data to manually retype or scrape figures out of static documents before they can analyse them.
+    </p>
+
+    <p>Nearly all of the datasets are also distributed only as bulk downloads rather than as disaggregated tables or indicators — a standard feature of statistical agencies' websites in many other countries. That means a user who needs a single variable for a single district must still download and process an entire national dataset to extract it.</p>
+      
+    <p class="report-text">
+      Some of the data is not reliably available at all. The download link for the Socio-Economic and Demographic Survey 2023 was broken at the time of this review. The issue extended beyond datasets: five webpages
+      <button type="button" class="btn-pill" onclick="openServersModal()">see servers</button>
+      affiliated with BBS tested by this newspaper were also non-functional.
+    </p>
+
+    <!-- The Servers Modal container -->
+    <div id="servers-modal-overlay" class="modal-overlay" onclick="closeServersModal()">
+      <div class="modal-card" onclick="event.stopPropagation()">
+        <div class="modal-header">
+          <h4>Server Statuses</h4>
+          <button type="button" class="modal-close-btn" onclick="closeServersModal()">&times;</button>
+        </div>
+        <ul class="server-list" style="margin-bottom: 20px;">
+          <li><span class="status-dot"></span><a href="https://hies.bbs.gov.bd/" target="_blank" rel="noopener">hies.bbs.gov.bd</a></li>
+          <li><span class="status-dot"></span><a href="http://203.112.218.67/bbsdis" target="_blank" rel="noopener">203.112.218.67/bbsdis</a></li>
+          <li><span class="status-dot"></span><a href="https://adms.bbs.gov.bd/" target="_blank" rel="noopener">adms.bbs.gov.bd</a></li>
+          <li><span class="status-dot"></span><a href="https://nsds.bbs.gov.bd/" target="_blank" rel="noopener">nsds.bbs.gov.bd</a></li>
+          <li><span class="status-dot"></span><a href="https://eservicedev.bbs.gov.bd/free-publication-data" target="_blank" rel="noopener">eservicedev.bbs.gov.bd</a></li>
+        </ul>
+        <div class="drawer-footer" style="font-family: var(--ui); font-size: 11px; margin-top: 10px; color: var(--gray-5);">Source: Server status tested July 2026.</div>
+      </div>
+    </div>
+
+    <p>The Daily Star spoke to Saeeda Begum, senior programmer at the Computer Wing of the Bangladesh Bureau of Statistics, who said the servers sometimes do not work. <mark style="background-color: rgba(198, 0, 1, 0.1); color: var(--breaking-accent); padding: 2px 4px; border-radius: 2px;">When this correspondent informed her that the server had been down for at least a year, she said, "We will look into it."</mark></p>
+
+    <div class="section-break">
+      <div class="section-break-marks" style="color: var(--gray-4); letter-spacing: 12px; font-size: 18px;">
+        &#x2022;&ensp;&#x2022;&ensp;&#x2022;
+      </div>
+    </div>
+    
+
+    
+    <h2 class="section-head">The numbers Bangladesh doesn't collect</h2>
+
+    <p>Beyond the compendium, The Daily Star identified 10 nationally important public-interest statistics that the government does not produce at all, although this does not represent an exhaustive list.</p>
+
+    <!-- Missing Statistics Premium Interactive Grid -->
+    <div class="ms-widget">
+      <div class="ms">
+        <div class="ms-grid" id="msGrid" role="group" aria-label="Ten missing datasets"></div>
+        <p class="ms-caption"><b>10 Statistics Bangladesh Does Not Collect</b></p>
+      </div>
+
+
+    </div>
+
+    <p>Suicide is a major public health concern in Bangladesh. According to a report quoting sources at the Police Headquarters, some 13,491 people took their own lives between January and November in 2025, averaging 41 deaths per day. The crisis is increasingly affecting young people; at least 403 students died by suicide in 2025 alone, says Aachol Foundation, an organisation working on suicide prevention and mental health awareness. Yet Bangladesh has no centralised suicide statistics, unlike neighbouring countries such as India and Nepal, which maintain such registries. There is no comprehensive mental health survey in Bangladesh as well.</p>
+
+    <!-- Quote Card: Pritom Kumar Das (News/Blue Accent) -->
+    <div class="quote-card" style="border-left-color: var(--news-accent); border-right-color: var(--news-accent);">
+      <div class="quote-source">
+        <div class="quote-avatar" style="color: var(--news-accent);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2H3c-1 0-1 1-1 2v4c0 1 1 1 2 1zm11 0c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2h-3c-1 0-1 1-1 2v4c0 1 1 1 2 1z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="quote-name">Pritom Kumar Das</div>
+          <div class="quote-title">Researcher, icddr'b</div>
+        </div>
+      </div>
+      <p class="quote-text">
+        "We are losing people, especially youths, increasingly, to mental health-related causes. Recent data suggest a surge in deaths linked to mental health issues<span class="ellipsis">...</span><span class="more-text" style="display: none;">, and this may itself be a public health crisis. We need a national suicide death registry to understand the true scale of the problem. Mental health also has a direct bearing on labour capacity — understanding its prevalence could help us design better interventions to maintain workforce productivity.</span>"
+        <button type="button" onclick="toggleQuote(this)" style="background: none; border: none; color: var(--news-accent); cursor: pointer; font-family: inherit; font-size: inherit; font-weight: bold; padding: 0; margin-left: 5px; text-decoration: underline;">see more</button>
+      </p>
+    </div>
+
+    <p>A similar blind spot exists for non-communicable diseases (NCDs), which account for more than <a href="https://www.bssnews.net/others/380814" target="_blank" rel="noopener">70 percent</a> of all deaths in the country. The government does maintain an NCD tracker in upazila hospitals, but it includes only those who seek NCD-related services there, leaving out the vast majority who do not.</p>
+
+    <p>There are other gaps which carry direct implications for accountability. Bangladesh publishes no official data on the socio-economic or demographic composition of its armed forces, leaving no way to assess whether the institution reflects the society it serves. Nor does the government release data on police use of force. The release of data on police use of force is a standard practice in many countries including the United Kingdom, New Zealand, and Canada.</p>
+    
+    <!-- Quote Card: Dr. Iftekharuzzaman (Culture/Purple Accent) -->
+    <div class="quote-card" style="border-left-color: var(--culture-accent); border-right-color: var(--culture-accent);">
+      <div class="quote-source">
+        <div class="quote-avatar" style="color: var(--culture-accent);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2H3c-1 0-1 1-1 2v4c0 1 1 1 2 1zm11 0c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v4c0 1.25.75 2 2 2h4c0 1.25-.75 2-2 2h-3c-1 0-1 1-1 2v4c0 1 1 1 2 1z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="quote-name">Dr. Iftekharuzzaman</div>
+          <div class="quote-title">Executive Director, Transparency International Bangladesh (TIB)</div>
+        </div>
+      </div>
+      <p class="quote-text">
+        "The lack of data in public domain on individuals employed with public money to serve public interest represents the culture of secrecy ingrained in our governance ecosystem rooted in colonial legacy.<span class="ellipsis">...</span><span class="more-text" style="display: none;"> Except for any personal data the disclosure of which may violate the constitutionally and legally guaranteed right to privacy should be proactively disclosed or should be at least available on request in compliance with the Right to Information Law. More disclosure means more transparent, open and accountable governance in general and increased openings for accountable public service in particular.</span>"
+        <button type="button" onclick="toggleQuote(this)" style="background: none; border: none; color: var(--culture-accent); cursor: pointer; font-family: inherit; font-size: inherit; font-weight: bold; padding: 0; margin-left: 5px; text-decoration: underline;">see more</button>
+      </p>
+    </div>
+
+    <p>Other statistics that this daily found wanting are representation of women in important decision-making sectors; Bangladeshi students going abroad; pre-monsoon surveys on aedes mosquitos; parliamentary activity statistics and comprehensive national crime statistics.</p>
+
+    <p>Police do maintain crime data broken down by division and metropolitan area, but centralised data is absent on where crimes occur, who the victims are, or what motivates them, details that is vital to understand whether any single incident can be understood as part of a broader pattern or not.</p>
+
+    <p>To fill this gap, journalists, researchers, and the public alike are left depending on NGOs or research organisations for such figures. Neighbouring India, by contrast, publishes comprehensive crime statistics annually.</p>
+
+  </article>
+
+  <!-- Editorial Note Carousel (vestigial container, styled cleanly) -->
+  <div class="note-carousel" style="display: none;">
+    <div class="note-ribbon">Editorial Note</div>
+    <div class="note-track" id="noteSlides"></div>
+    <div class="note-dots" id="noteDots" style="display:none;"></div>
+    <div class="note-controls">
+      <div class="note-arrows">
+        <button id="notePrev" aria-label="Previous note">←</button>
+        <button id="noteNext" aria-label="Next note">→</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Premium Footer -->
+  <footer>
+    <p style="margin: 0 0 6px; font-weight: 500; color: var(--gray-7);">Visualisation: Mir Rownak &amp; Abudullah Hel Bubun</p>
+    <p style="margin: 0;">&copy; 2026 The Daily Star. All rights reserved. Research &amp; Data Analysis Desk.</p>
+  </footer>
+
+</div><!-- /.wrap -->
+
+<!-- Publications with Excel Datasets Modal -->
+<div id="bbs-modal-overlay" class="modal-overlay" onclick="closeBbsModal()">
+  <div class="modal-card" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <h4>Publications with Excel Datasets</h4>
+      <button type="button" class="modal-close-btn" onclick="closeBbsModal()">&times;</button>
+    </div>
+    <ul class="modal-body-list">
+      <li>
+        <span class="modal-bullet"></span>
+        <strong>Population and Housing Census 2022</strong>
+      </li>
+      <li>
+        <span class="modal-bullet"></span>
+        <strong>Economic Census 2024</strong>
+      </li>
+      <li>
+        <span class="modal-bullet"></span>
+        <strong>Labour Force Survey 2025</strong>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- Scripts Section -->
+<script>
+  /* ---------- Publications Table Pagination ---------- */
+  (function(){
+    var perPage = 8;
+    var tbody = document.getElementById('dtbBody');
+    var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+    var pager = document.getElementById('dtbPagination');
+    var totalPages = Math.ceil(rows.length / perPage);
+    var current = 1;
+
+    function render(){
+      rows.forEach(function(row, i){
+        var page = Math.floor(i / perPage) + 1;
+        row.style.display = (page === current) ? '' : 'none';
+      });
+      pager.innerHTML = '';
+
+      var prev = document.createElement('button');
+      prev.textContent = '←';
+      prev.disabled = current === 1;
+      prev.onclick = function(){ current--; render(); };
+      pager.appendChild(prev);
+
+      for(var p = 1; p <= totalPages; p++){
+        (function(p){
+          var btn = document.createElement('button');
+          btn.textContent = p;
+          if(p === current) btn.classList.add('active');
+          btn.onclick = function(){ current = p; render(); };
+          pager.appendChild(btn);
+        })(p);
+      }
+
+      var next = document.createElement('button');
+      next.textContent = '→';
+      next.disabled = current === totalPages;
+      next.onclick = function(){ current++; render(); };
+      pager.appendChild(next);
+    }
+
+    render();
+  })();
+
+  /* ---------- Excel Datasets Modal Controllers ---------- */
+  function openBbsModal() {
+    var overlay = document.getElementById('bbs-modal-overlay');
+    overlay.style.display = 'flex';
+    document.body.style.overflow = 'hidden'; 
+  }
+
+  function closeBbsModal() {
+    var overlay = document.getElementById('bbs-modal-overlay');
+    overlay.style.display = 'none';
+    document.body.style.overflow = ''; 
+  }
+
+  // Close modal on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      closeBbsModal();
+    }
+  });
+
+  /* ---------- Server status list drawer toggle ---------- */
+  function openServersModal() {
+    var overlay = document.getElementById('servers-modal-overlay');
+    overlay.style.display = 'flex';
+    document.body.style.overflow = 'hidden'; 
+  }
+  function closeServersModal() {
+    var overlay = document.getElementById('servers-modal-overlay');
+    overlay.style.display = 'none';
+    document.body.style.overflow = ''; 
+  }
+
+  /* ---------- Quote expansion toggler ---------- */
+  function toggleQuote(btn) {
+    const paragraph = btn.parentElement;
+    const moreText = paragraph.querySelector('.more-text');
+    const ellipsis = paragraph.querySelector('.ellipsis');
+    
+    if (moreText.style.display === "none") {
+      moreText.style.display = "inline";
+      ellipsis.style.display = "none";
+      btn.innerHTML = "see less";
+    } else {
+      moreText.style.display = "none";
+      ellipsis.style.display = "inline";
+      btn.innerHTML = "see more";
+    }
+  }
+
+  /* ---------- Missing Datasets Interactive Widget Controller ---------- */
+  (function(){
+    var DATA = [
+      {
+        name: 'Centralised national suicide database',
+        why: 'Bangladesh has no official suicide reporting mechanism at all, relying only on scattered police records and media reports rather than standardised, case-level data — without which the government cannot identify at-risk groups, evaluate prevention programmes, or produce a reliable national rate for WHO reporting.',
+        category: 'HEALTH & SAFETY',
+        colorVar: '--breaking-accent',
+        icon: '&#10010;' // Cross
+      },
+      {
+        name: 'Representation of women in important decision-making sectors',
+        why: "No single, cross-sector dataset tracks women's share of seats in the judiciary, senior civil service, corporate boards, armed forces leadership and local government, making it hard to hold the state accountable for its own gender-parity commitments under SDG 5 and indicator 16.7.1.",
+        category: 'GENDER & SDG',
+        colorVar: '--culture-accent',
+        icon: '&#9792;' // Female sign
+      },
+      {
+        name: 'Bangladeshi students going abroad',
+        why: "No centralised administrative dataset tracks how many Bangladeshi students study abroad each year, to which countries, in which fields, or how many return; the widely cited figure of roughly 50,000 is a modelled UNESCO estimate built from destination-country records, not Bangladesh's own data, weakening oversight of visa and education-agent fraud and brain-drain policy.",
+        category: 'EDUCATION & MIGRATION',
+        colorVar: '--business-accent',
+        icon: '&#9992;' // Airplane
+      },
+      {
+        name: 'Pre-monsoon surveys on Aedes mosquitoes',
+        why: "Dhaka's recurring, increasingly severe dengue outbreaks reflect the absence of a routine, nationwide pre-monsoon entomological surveillance programme; without fixed-schedule larval and adult vector-density indices, outbreaks are typically detected only after case counts have already surged.",
+        category: 'HEALTH & ENVIRONMENT',
+        colorVar: '--sports-accent',
+        icon: '&#9888;' // Warning sign
+      },
+      {
+        name: 'Comprehensive national crime statistics',
+        why: 'Bangladesh Police publishes basic yearly crime counts, but centralised data is absent on where crimes occur, who the victims are, or what motivates them, details that is vital to understand whether any single incident can be understood as part of a broader pattern or not.',
+        category: 'PUBLIC SAFETY',
+        colorVar: '--breaking-accent',
+        icon: '&#9878;' // Scales
+      },
+      {
+        name: 'Comprehensive mental health survey',
+        why: 'Bangladesh has never conducted a nationally representative survey measuring the prevalence of mental, neurological and substance-use disorders, leaving no baseline to size the required mental-health workforce or budget.',
+        category: 'HEALTH & SAFETY',
+        colorVar: '--breaking-accent',
+        icon: '&#9825;' // Heart outline
+      },
+      {
+        name: 'Demographic composition of Bangladesh armed forces and civilian bureaucracy',
+        why: "Bangladesh does not publish a breakdown of its armed forces or civilian bureaucracy by gender, rank, religion or regional origin, making it impossible to independently assess whether these institutions reflect the society they serve.",
+        category: 'GOVERNANCE & ACCOUNTABILITY',
+        colorVar: '--news-accent',
+        icon: '&#128101;' // Users
+      },
+      {
+        name: 'Statistics on incidents where police officers use force',
+        why: 'No public dataset tracks incidents in which police use force — firearms, batons or physical restraint — leaving allegations of excessive or extrajudicial force documented only piecemeal by NGOs and journalists rather than official, auditable records.',
+        category: 'HUMAN RIGHTS',
+        colorVar: '--breaking-accent',
+        icon: '&#128737;' // Shield
+      },
+      {
+        name: 'Centralized cancer tracking',
+        why: "Bangladesh has no centralised, population-based cancer statistics; the cancer-burden figures officially cited are modelled WHO/GLOBOCAN estimates rather than domestic registration data.",
+        category: 'HEALTH & MEDICINE',
+        colorVar: '--breaking-accent',
+        icon: '&#127973;' // Hospital
+      },
+      {
+        name: 'Comprehensive parliamentary open data',
+        why: "The Jatiya Sangsad publishes little data on individual MPs' attendance, questions asked, private bills introduced, or committee participation, preventing journalists, researchers and citizens from systematically tracking lawmaker performance between elections.",
+        category: 'GOVERNANCE & TRANSPARENCY',
+        colorVar: '--news-accent',
+        icon: '&#127963;' // Building
+      }
+    ];
+
+    var grid = document.getElementById('msGrid');
+
+    DATA.forEach(function(item){
+      var btn = document.createElement('button');
+      btn.className = 'ms-card';
+      btn.type = 'button';
+      btn.setAttribute('aria-label', item.name);
+      btn.style.setProperty('--cat', 'var(' + item.colorVar + ')');
+      btn.innerHTML = `
+        <div class="ms-card-header">
+          <span class="icon">${item.icon || '&#8709;'}</span>
+          <div class="text-wrap">
+            <span class="text">${item.name}</span>
+            <span class="click-to-see">Click to see &darr;</span>
+          </div>
+        </div>
+        <div class="details">
+          <div class="details-inner">
+            <div class="details-content">${item.why || 'Rationale not yet drafted.'}</div>
+          </div>
+        </div>
+      `;
+      btn.addEventListener('click', function(){ 
+        this.classList.toggle('expanded'); 
+      });
+      grid.appendChild(btn);
+    });
+  })();
+
+  /* ---------- Editorial notes carousel (vestigial controller) ---------- */
+  (function(){
+    var notes = [
+      { html: "<strong>Reminder —</strong> Talk to TIB." }
+    ];
+
+    var track = document.getElementById('noteSlides');
+    if (!track) return;
+    var dotsWrap = document.getElementById('noteDots');
+    var prevBtn = document.getElementById('notePrev');
+    var nextBtn = document.getElementById('noteNext');
+    var index = 0;
+
+    track.innerHTML = notes.map(function(n){ return '<div class="note-slide">' + n.html + '</div>'; }).join('');
+    if(dotsWrap) {
+      dotsWrap.innerHTML = notes.map(function(_, i){ return '<button aria-label="Go to note ' + (i+1) + '"' + (i===0 ? ' class="active"' : '') + '></button>'; }).join('');
+    }
+
+    var dots = dotsWrap ? Array.prototype.slice.call(dotsWrap.children) : [];
+
+    function render(){
+      track.style.transform = 'translateX(-' + (index * 100) + '%)';
+      dots.forEach(function(d, i){ d.classList.toggle('active', i === index); });
+      if(prevBtn) prevBtn.disabled = index === 0;
+      if(nextBtn) nextBtn.disabled = index === notes.length - 1;
+    }
+
+    if(prevBtn) prevBtn.addEventListener('click', function(){ if(index > 0){ index--; render(); } });
+    if(nextBtn) nextBtn.addEventListener('click', function(){ if(index < notes.length - 1){ index++; render(); } });
+    dots.forEach(function(d, i){ d.addEventListener('click', function(){ index = i; render(); }); });
+
+    render();
+  })();
+
+  /* ---------- Scroll reveal animation ---------- */
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.body.classList.add('reveal-on');
+    var sel = 'article p, .section-head, .stat-strip, .quote-card, .data-table-block, .ms-widget, .spi-panel';
+    var els = [].slice.call(document.querySelectorAll(sel));
+    els.forEach(function (el) { el.classList.add('reveal'); });
+    var io = new IntersectionObserver(function (ents) {
+      ents.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+
+  /* ---------- Pub-toggle more/less logic ---------- */
+  (function() {
+    function updateToggles() {
+      var texts = document.querySelectorAll('.pub-name-text');
+      texts.forEach(function(pt) {
+        var btn = pt.nextElementSibling;
+        if (btn && btn.classList.contains('pub-toggle')) {
+          if (pt.scrollHeight > pt.clientHeight || pt.classList.contains('expanded')) {
+            btn.style.display = 'inline-block';
+          } else {
+            btn.style.display = 'none';
+          }
+        }
+      });
+    }
+    window.addEventListener('load', updateToggles);
+    window.addEventListener('resize', updateToggles);
+    // Run once immediately in case load already fired or to prevent flash
+    updateToggles();
+  })();
+</script>
+
+</body>
+</html>
